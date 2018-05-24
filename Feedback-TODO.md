@@ -1,6 +1,6 @@
 ### Feedback
 
-* @goinggo: we will likely want to wordsmith the markdown in Google Docs (or similar) first, and then "merge" with the script in the markdown file later
+* @goinggo - we will likely want to wordsmith the markdown in Google Docs (or similar) first, and then "merge" with the script in the markdown file later
 
 ### TODO
 
