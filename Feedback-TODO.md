@@ -1,3 +1,10 @@
+### High level goals
+
+* Make it easy to add new guides (a guide comprises a human readable markdown file and a corresponding bash script)
+* Ensure the script gives us reproducible results, where we can assert etc
+* Reference the script (commands and output) from the corresponding markdown file
+* Therefore have the entire guide (markdown and script) remain in sync
+
 ### Feedback
 
 * [@goinggo](https://github.com/goinggo): we will likely want to wordsmith the markdown in Google Docs (or similar) first, and then "merge" with the script in the markdown file later
