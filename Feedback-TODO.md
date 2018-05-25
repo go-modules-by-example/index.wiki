@@ -2,6 +2,12 @@
 
 * [@goinggo](https://github.com/goinggo): we will likely want to wordsmith the markdown in Google Docs (or similar) first, and then "merge" with the script in the markdown file later
 
+### Guides to write
+
+* Finish/improve the Buffalo example as a guide for `dep` migration
+* "How do I exclude a dependency's test dependencies?" - a common question in `#vgo`. Write a guide that explains what's going on here
+* "How do I structure a mono-repo? Do I have just one `go.mod` at the root? How do I decide where to place a `go.mod`?" - a less common question in `#vgo`, but a good one to tackle
+
 ### TODO
 
 * Automate the building of a table of contents in this README
