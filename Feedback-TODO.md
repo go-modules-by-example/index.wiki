@@ -18,6 +18,7 @@
 * A guide on how [Hugo](https://github.com/gohugoio/hugo) migrated from dep to vgo - perhaps ask [@bep](https://github.com/bep) to help finesse this one?
 * _"How do I use custom import paths with vgo?"_
 * Using internal packages with modules
+* How to use `vgo get X@branch`
 
 ### TODO
 
