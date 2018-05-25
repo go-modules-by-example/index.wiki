@@ -16,6 +16,7 @@
 * _"How do I exclude a dependency's test dependencies?"_ - a common question in `#vgo`. Write a guide that explains what's going on here
 * _"How do I structure a mono-repo? Do I have just one `go.mod` at the root? How do I decide where to place a `go.mod`?"_ - a less common question in `#vgo`, but a good one to tackle
 * A guide on how [Hugo](https://github.com/gohugoio/hugo) migrated from dep to vgo - perhaps ask [@bep](https://github.com/bep) to help finesse this one?
+* _"How do I use custom import paths with vgo?"_
 
 ### TODO
 
