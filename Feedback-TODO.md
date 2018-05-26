@@ -19,6 +19,8 @@
 * _"How do I use custom import paths with vgo?"_
 * Using internal packages with modules
 * How to use `vgo get X@branch`
+* Using `vgo vendor` - how, and why would you do it?
+* How and when to use a proxy (including a proxy to the local file system)
 
 ### TODO
 
