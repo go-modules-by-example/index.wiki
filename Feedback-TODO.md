@@ -21,6 +21,7 @@
 * How to use `vgo get X@branch`
 * Using `vgo vendor` - how, and why would you do it?
 * How and when to use a proxy (including a proxy to the local file system)
+* Using `vgo run` (with the new package argument, when supported), particularly with module versions `>= 2`
 
 ### TODO
 
