@@ -24,6 +24,7 @@
 * Using `vgo run` (with the new package argument, when supported), particularly with module versions `>= 2`
 * Using `GOPROXY`
 * _"How and why would I use `go.modverify`?_"
+* _"How do I work with forks?"_
 
 ### TODO
 
