@@ -25,6 +25,7 @@
 * Using `GOPROXY`
 * _"How and why would I use `go.modverify`?_"
 * _"How do I work with forks?"_
+* _"My git repo has a number of packages within it (but it's not a classic mono-repo). How do I decide which packages should be separate modules? What are the pros and cons of having a single top-level module vs more modules?"_
 
 ### TODO
 
