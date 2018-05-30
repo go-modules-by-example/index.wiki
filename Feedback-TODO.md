@@ -30,5 +30,4 @@
 ### TODO
 
 * Automate the building of a table of contents in this README
-* Make this a vgo project... obviously
-* Move away from vendor of mvdan.cc/sh - currently vendoring to work around an issue with single statement printing
+* Switch from horrendous `bash`-based Github API access to a simple Go program that has various commands
