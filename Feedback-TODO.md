@@ -28,6 +28,7 @@
 * _"My git repo has a number of packages within it (but it's not a classic mono-repo). How do I decide which packages should be separate modules? What are the pros and cons of having a single top-level module vs more modules?"_
 * _"How can I grep all of myapp's dependencies?"_ (reuse part of [this answer](https://groups.google.com/d/msg/golang-nuts/5mmwclyCLhw/Mz7RHxAlAAAJ))
 * _"How do I use tools like `godef` with `vgo`?"_
+* _"How do vgo and -X ld flags work together?"_
 
 ### TODO
 
