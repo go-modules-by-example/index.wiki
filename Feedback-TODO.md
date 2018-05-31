@@ -29,6 +29,7 @@
 * _"How can I grep all of myapp's dependencies?"_ (reuse part of [this answer](https://groups.google.com/d/msg/golang-nuts/5mmwclyCLhw/Mz7RHxAlAAAJ))
 * _"How do I use tools like `godef` with `vgo`?"_
 * _"How do vgo and -X ld flags work together?"_
+* _"How do I declare and work with submodules?"_ (needs a resolution on [this issue](https://github.com/golang/go/issues/25272))
 
 ### TODO
 
