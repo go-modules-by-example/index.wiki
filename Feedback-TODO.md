@@ -36,3 +36,4 @@
 
 * Automate the building of a table of contents in this README
 * Switch from horrendous `bash`-based Github API access to a simple Go program that has various commands
+* Tidy up common script elements into a sourced file (that `egrunner` then ignores), e.g. `git config --global advice.detachedHead false`, `assert` etc.
