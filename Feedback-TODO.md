@@ -31,6 +31,7 @@
 * _"How do vgo and -X ld flags work together?"_
 * _"How do I declare and work with submodules?"_ (needs a resolution on [this issue](https://github.com/golang/go/issues/25272))
 * _"How do I work with projects/packages that have not yet been converted to by Go modules?"_ (possibly borrow from https://github.com/golang/go/issues/25674)
+* Example using `-getmode=vendor`, `-getmode=local`
 
 ### TODO
 
