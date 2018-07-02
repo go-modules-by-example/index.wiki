@@ -33,6 +33,7 @@
 * _"How do I work with projects/packages that have not yet been converted to by Go modules?"_ (possibly borrow from https://github.com/golang/go/issues/25674)
 * Example using `-getmode=vendor`, `-getmode=local`
 * `vgo get` of module with no package in root
+* `vgo list -m` examples
 
 ### TODO
 
