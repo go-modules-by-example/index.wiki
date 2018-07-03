@@ -34,6 +34,7 @@
 * Example using `-getmode=vendor`, `-getmode=local`
 * `vgo get` of module with no package in root based on https://go-review.googlesource.com/c/vgo/+/120995
 * `vgo list -m` examples based on https://go-review.googlesource.com/c/vgo/+/120198
+* Direct vs indirect module dependencies
 
 ### TODO
 
