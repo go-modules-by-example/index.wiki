@@ -36,6 +36,7 @@
 * `vgo list -m` examples based on https://go-review.googlesource.com/c/vgo/+/120198
 * Direct vs indirect module dependencies
 * Running `vgo test ./...` from the root of a repo
+* Test that `vgo list -m -json` works in the presence of errors
 
 ### TODO
 
