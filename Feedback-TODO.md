@@ -37,6 +37,7 @@
 * Direct vs indirect module dependencies
 * Running `vgo test ./...` from the root of a repo
 * Test that `vgo list -m -json` works in the presence of errors
+* Add example that uses CLI tool to edit `go.mod` instead of hand editing (e.g. `replace`)
 
 ### TODO
 
