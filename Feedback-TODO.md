@@ -40,6 +40,7 @@
 * Add example that uses CLI tool to edit `go.mod` instead of hand editing (e.g. `replace`)
 * Example that depends on both v1 and v2 of a module
 * Example that uses `go list`... and show it ignores submodules
+* https://github.com/golang/go/issues/27457#issuecomment-419364867 as of https://github.com/prometheus/prometheus/commit/068eaa5dbfce6c08f3d05d3d3c0bfd96267cfed2
 
 ### TODO
 
