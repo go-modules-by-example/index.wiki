@@ -42,6 +42,9 @@
 * Example that uses `go list`... and show it ignores submodules
 * https://github.com/golang/go/issues/27457#issuecomment-419364867 as of https://github.com/prometheus/prometheus/commit/068eaa5dbfce6c08f3d05d3d3c0bfd96267cfed2
 * How to use `go list` for packages/modules; i.e. to list test dependencies
+* Using `go mod`
+  * `go mod edit` and its various flags
+  * ...
 
 ### TODO
 
