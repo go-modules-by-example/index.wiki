@@ -45,6 +45,7 @@
 * Using `go mod`
   * `go mod edit` and its various flags
   * ...
+* Visualising dependencies using `go mod graph` and `dot`
 
 ### TODO
 
