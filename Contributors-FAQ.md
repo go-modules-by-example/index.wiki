@@ -1,0 +1,1 @@
+* Standardise on creating examples in `$HOME/scratchpad/XYZ`
