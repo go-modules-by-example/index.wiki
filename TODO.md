@@ -23,6 +23,7 @@
   * `go mod edit` and its various flags, instead of creating file by hand
   * `go mod why`
   * Visualising dependencies using `go mod graph` and `dot`
+* Options for how to structure your repo when making breaking changes
 
 ### TODO
 
