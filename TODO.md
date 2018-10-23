@@ -26,6 +26,7 @@
 * Options for how to structure your repo when making breaking changes
 * Using 'golang.org/x/tools/cmd/digraph' to analyse dependencies
 * Using https://github.com/rsc/goversion
+* Writing a tool using `go/packages` to analyse modules-based code
 
 ### TODO
 
