@@ -29,7 +29,7 @@
 * Using https://github.com/rsc/goversion
 * Writing a tool using `go/packages` to analyse modules-based code
 * Use https://github.com/rogpeppe/gomodmerge
-* Example using https://gist.github.com/ajstarks/6b1128976479f98dde59bf2b78b9d76b
+* Example using https://gist.github.com/ajstarks/6b1128976479f98dde59bf2b78b9d76b / https://github.com/ajstarks/radial/blob/master/README.md
 
 ### TODO
 
