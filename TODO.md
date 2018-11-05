@@ -23,6 +23,7 @@
   * `go mod edit` and its various flags, instead of creating file by hand
   * `go mod why`
     * Difference between using `-m` and not; take `aws-sdk-go` example with `github.com/davecgh/go-spew`
+    * https://github.com/golang/go/issues/28171
   * Visualising dependencies using `go mod graph` and `dot`
 * Options for how to structure your repo when making breaking changes
 * Using 'golang.org/x/tools/cmd/digraph' to analyse dependencies
