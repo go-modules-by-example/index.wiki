@@ -26,3 +26,5 @@ which results in (code highlighting does not show up in wiki):
 
     ...
     ```
+
+* Command line tools `tree` and `docker` are available if required. `docker` requires some special invocation however from `egrunner`. See [`CONTRIBUTING.md`](https://raw.githubusercontent.com/go-modules-by-example/index/master/CONTRIBUTING.md) for an example
